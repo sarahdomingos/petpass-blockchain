@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build and cache
+dist/
+build/
+cache/
+coverage/
+coverage.json
+artifacts/
+typechain-types/
+.turbo/
+.next/
+out/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Hardhat
+cache_hardhat/
+deployments/
+
+# Coverage
+lcov.info

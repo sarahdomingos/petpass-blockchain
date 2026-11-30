@@ -1,0 +1,29 @@
+{
+  "name": "petpass",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PetPass: carteira digital de vacinação para pets com registro verificável em Ethereum",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "contracts:install": "pnpm --filter @petpass/contracts install",
+    "contracts:clean": "pnpm --filter @petpass/contracts clean",
+    "contracts:compile": "pnpm --filter @petpass/contracts compile",
+    "contracts:test": "pnpm --filter @petpass/contracts test",
+    "contracts:coverage": "pnpm --filter @petpass/contracts coverage",
+    "contracts:node": "pnpm --filter @petpass/contracts node",
+    "contracts:deploy:local": "pnpm --filter @petpass/contracts deploy:local",
+    "contracts:deploy:sepolia": "pnpm --filter @petpass/contracts deploy:sepolia",
+    "contracts:verify:sepolia": "pnpm --filter @petpass/contracts verify:sepolia",
+    "frontend:dev": "pnpm --filter @petpass/frontend dev",
+    "frontend:build": "pnpm --filter @petpass/frontend build"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  },
+  "dependencies": {
+    "pnpm": "^12.23.0"
+  }
+}
